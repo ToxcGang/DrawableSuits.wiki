@@ -1,55 +1,33 @@
 # DrawableSuits Wiki
 
-> **DrawableSuits** is a [Lethal Company](https://store.steampowered.com/app/1966720/Lethal_Company/) v81 BepInEx mod that lets players draw on suits in-game, place image decals, save and load custom designs, and apply edited textures to both vanilla and modded suits.
+DrawableSuits is a **Lethal Company BepInEx mod** that lets players draw on the suit they are currently wearing from inside the game.
 
----
+Current documented version: **0.5.77**
 
-## 🗂️ Wiki Pages
+## Main features
 
-| Page | Description |
-|------|-------------|
-| [Installation](Installation) | How to install DrawableSuits |
-| [Usage Guide](Usage-Guide) | Keyboard, mouse, and controller controls |
-| [Features](Features) | Full feature breakdown |
-| [Decals](Decals) | Using and importing image decals |
-| [Save & Load](Save-and-Load) | Design persistence and file structure |
-| [Multiplayer](Multiplayer) | How sync works in multiplayer sessions |
-| [Modded Suits](Modded-Suits) | Compatibility with modded suits |
-| [Configuration](Configuration) | BepInEx config options |
-| [Known Limitations](Known-Limitations) | Edge cases and current limits |
-| [Changelog](Changelog) | Version history |
+- Third-person suit editor with a frozen avatar pose for stable painting.
+- Always-visible UV texture panel for direct texture editing.
+- Paint, Erase, Fill, Decal, Sticker, Text, Eyedropper, and Mirror tools.
+- Brush shapes, recent colors, undo history, saved designs, and portable `DSUIT2:` design codes.
+- Decal and sticker temporary edits for crop, stretch, flip, and filters.
+- Multiplayer Apply/Save sync for other players who also have DrawableSuits installed.
+- Applied designs can be reused on matching dead bodies and ragdolls.
 
----
+## Good first pages
 
-## ⚡ Quick Start
+- [Getting Started](Getting-Started)
+- [Controls](Controls)
+- [Tools](Tools)
+- [Decals and Stickers](Decals-and-Stickers)
+- [Designs and Codes](Designs-and-Codes)
+- [Multiplayer Sync](Multiplayer-Sync)
+- [Compatibility](Compatibility)
+- [Configuration](Configuration)
+- [Troubleshooting](Troubleshooting)
 
-1. Install [BepInExPack for Lethal Company](https://thunderstore.io/c/lethal-company/p/BepInEx/BepInExPack/).
-2. Build the project with `dotnet build -c Release` and copy the output DLL into your plugin folder, or install via Thunderstore.
-3. Launch Lethal Company and join a game.
-4. Press **F8** to open the suit editor.
-5. Pick a color, brush size, and start painting!
+## Important notes
 
----
+DrawableSuits is designed around the player's currently worn suit. Older workflows such as manual suit selection, part picking, and external decal file picker behavior are no longer part of the current public instructions.
 
-## 🎮 Default Controls at a Glance
-
-| Action | Keyboard / Mouse | Controller |
-|--------|-----------------|------------|
-| Open Editor | `F8` | `View/Back + Y` |
-| Paint | Left-click drag | Right Trigger |
-| Undo | `Ctrl+Z` | `X` |
-| Cycle Tools | `Tab` | `Y` |
-| Save Design | `Ctrl+S` | `Start` |
-| Apply to Suit | `Enter` | `A` |
-| Rotate Preview | `Q` / `E` | Bumpers |
-
----
-
-## 🔗 Links
-
-- [GitHub Repository](https://github.com/ToxcGang/DrawableSuits)
-- [Discussions](https://github.com/ToxcGang/DrawableSuits/discussions)
-- [Issues / Bug Reports](https://github.com/ToxcGang/DrawableSuits/issues)
-- [Security Policy](https://github.com/ToxcGang/DrawableSuits/security/policy)
-- [MIT License](https://github.com/ToxcGang/DrawableSuits/blob/main/LICENSE)
-
+DrawableSuits is **not compatible with ModelReplacementAPI**. Replacement models may use separate meshes, renderers, or materials that DrawableSuits cannot safely map to the original suit texture.
